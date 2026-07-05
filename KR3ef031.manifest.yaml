@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ef031_000.yaml, hash: 'sha256:3a50db394e1a02afcce2e55f4385f8d6129526720c14ea00a234ba956a8b0be7'}
+  - {seq: 0, filename: KR3ef031_000.yaml, hash: 'sha256:3f9da21015abdcfc6451c9b55cf52821290e3a83f0ba6e1130e2879ef46be4a8'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ef031_000.markers.yaml, hash: 'sha256:1fde055a5c94ec2a55fbbcf801f0dac27e401f33eed4075ec289c89908e0e9fe'}
+  - {seq: 0, role: markers, filename: assets/KR3ef031_000.markers.yaml, hash: 'sha256:42eea37d830ee40400b44b32d06d4a5ff16af99e95c8de3dbb98e6ba5c2b8b8b'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1651,7 +1651,4 @@ table_of_contents:
   label: 附中藥計量新舊對照換算表
   type: section
   level: 1
-hash: sha256:a687e61b37afa8bfbbde0f498123963830836a0aaf23546eb577fc94055c5b2e
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:70b6abff054556d797506647b2359d3b5163965451f7d35930b71841f35827d2
