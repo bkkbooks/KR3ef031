@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ef031/v1
 canonical_location: https://kanripo.org/bkk/KR3ef031/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 增訂通俗傷寒論
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ef031_000.yaml, hash: 'sha256:3f9da21015abdcfc6451c9b55cf52821290e3a83f0ba6e1130e2879ef46be4a8'}
+  - {seq: 0, filename: KR3ef031_000.yaml, hash: 'sha256:b5c0e7231cf068b109c1916507b8ce7c0b099092cdb77db8e96a2392c158bfda'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ef031_000.markers.yaml, hash: 'sha256:42eea37d830ee40400b44b32d06d4a5ff16af99e95c8de3dbb98e6ba5c2b8b8b'}
+  - {seq: 0, role: markers, filename: assets/KR3ef031_000.markers.yaml, hash: 'sha256:6fbab9fc9542bb583ce046d602192dabb147d33effdd0541f6837e3f719b510d'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1651,4 +1651,7 @@ table_of_contents:
   label: 附中藥計量新舊對照換算表
   type: section
   level: 1
-hash: sha256:70b6abff054556d797506647b2359d3b5163965451f7d35930b71841f35827d2
+hash: sha256:a7f0106625c027c0fd593f2fdde2c4fca6c8ef58bae4fb93ba12bd2a12e791ed
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
